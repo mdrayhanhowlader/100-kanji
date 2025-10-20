@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Kanji Reference Chart</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            margin: 0;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        .row-section {
+            margin-bottom: 35px;
+        }
+        .row-title {
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1.2em;
+            margin-bottom: 15px;
+        }
+        .kanji-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .kanji-card {
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 15px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .kanji-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            border-color: #764ba2;
+        }
+        .kanji-character {
+            font-size: 3em;
+            text-align: center;
+            color: #333;
+            font-weight: bold;
+            margin-bottom: 8px;
+            font-family: 'MS Mincho', 'Yu Mincho', serif;
+        }
+        .kanji-reading {
+            text-align: center;
+            color: #555;
+            font-size: 0.95em;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        .kanji-meaning {
+            text-align: center;
+            color: #764ba2;
+            font-weight: 600;
+            font-size: 1.05em;
+        }
+        @media (max-width: 768px) {
+            .kanji-grid {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            }
+            h1 {
+                font-size: 1.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>基本漢字 - Basic Kanji</h1>
+        <p class="subtitle">100 Essential Japanese Characters</p>
+
+        <div class="row-section">
+            <div class="row-title">Row 1: Nature Elements</div>
+            <div class="kanji-grid">
+                <div class="kanji-card">
+                    <div class="kanji-character">山</div>
+                    <div class="kanji-reading">yama</div>
+                    <div class="kanji-meaning">mountain</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">川</div>
+                    <div class="kanji-reading">kawa</div>
+                    <div class="kanji-meaning">river</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">田</div>
+                    <div class="kanji-reading">ta</div>
+                    <div class="kanji-meaning">rice field</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">日</div>
+                    <div class="kanji-reading">hi / nichi</div>
+                    <div class="kanji-meaning">day, sun</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">月</div>
+                    <div class="kanji-reading">tsuki / getsu</div>
+                    <div class="kanji-meaning">moon, month</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">火</div>
+                    <div class="kanji-reading">hi / ka</div>
+                    <div class="kanji-meaning">fire</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">水</div>
+                    <div class="kanji-reading">mizu / sui</div>
+                    <div class="kanji-meaning">water</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">木</div>
+                    <div class="kanji-reading">ki / moku</div>
+                    <div class="kanji-meaning">tree, wood</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">金</div>
+                    <div class="kanji-reading">kane / kin</div>
+                    <div class="kanji-meaning">gold, money</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">土</div>
+                    <div class="kanji-reading">tsuchi / do</div>
+                    <div class="kanji-meaning">earth, soil</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row-section">
+            <div class="row-title">Row 2: Numbers (1-10)</div>
+            <div class="kanji-grid">
+                <div class="kanji-card">
+                    <div class="kanji-character">一</div>
+                    <div class="kanji-reading">ichi</div>
+                    <div class="kanji-meaning">one</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">二</div>
+                    <div class="kanji-reading">ni</div>
+                    <div class="kanji-meaning">two</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">三</div>
+                    <div class="kanji-reading">san</div>
+                    <div class="kanji-meaning">three</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">四</div>
+                    <div class="kanji-reading">yon / shi</div>
+                    <div class="kanji-meaning">four</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">五</div>
+                    <div class="kanji-reading">go</div>
+                    <div class="kanji-meaning">five</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">六</div>
+                    <div class="kanji-reading">roku</div>
+                    <div class="kanji-meaning">six</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">七</div>
+                    <div class="kanji-reading">nana / shichi</div>
+                    <div class="kanji-meaning">seven</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">八</div>
+                    <div class="kanji-reading">hachi</div>
+                    <div class="kanji-meaning">eight</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">九</div>
+                    <div class="kanji-reading">kyuu / ku</div>
+                    <div class="kanji-meaning">nine</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">十</div>
+                    <div class="kanji-reading">juu</div>
+                    <div class="kanji-meaning">ten</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row-section">
+            <div class="row-title">Row 3: Numbers & Directions</div>
+            <div class="kanji-grid">
+                <div class="kanji-card">
+                    <div class="kanji-character">百</div>
+                    <div class="kanji-reading">hyaku</div>
+                    <div class="kanji-meaning">hundred</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">千</div>
+                    <div class="kanji-reading">sen</div>
+                    <div class="kanji-meaning">thousand</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">万</div>
+                    <div class="kanji-reading">man</div>
+                    <div class="kanji-meaning">ten thousand</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">円</div>
+                    <div class="kanji-reading">en</div>
+                    <div class="kanji-meaning">yen, circle</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">年</div>
+                    <div class="kanji-reading">toshi / nen</div>
+                    <div class="kanji-meaning">year</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">上</div>
+                    <div class="kanji-reading">ue / a</div>
+                    <div class="kanji-meaning">up, above</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">下</div>
+                    <div class="kanji-reading">shita / sa</div>
+                    <div class="kanji-meaning">down, below</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">中</div>
+                    <div class="kanji-reading">naka / chuu</div>
+                    <div class="kanji-meaning">middle, inside</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">分</div>
+                    <div class="kanji-reading">wa / fun / bun</div>
+                    <div class="kanji-meaning">minute, divide</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row-section">
+            <div class="row-title">Row 4: Body Parts & People</div>
+            <div class="kanji-grid">
+                <div class="kanji-card">
+                    <div class="kanji-character">人</div>
+                    <div class="kanji-reading">hito / jin</div>
+                    <div class="kanji-meaning">person</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">子</div>
+                    <div class="kanji-reading">ko / shi</div>
+                    <div class="kanji-meaning">child</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">女</div>
+                    <div class="kanji-reading">onna / jo</div>
+                    <div class="kanji-meaning">woman</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">男</div>
+                    <div class="kanji-reading">otoko / dan</div>
+                    <div class="kanji-meaning">man</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">目</div>
+                    <div class="kanji-reading">me</div>
+                    <div class="kanji-meaning">eye</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">口</div>
+                    <div class="kanji-reading">kuchi / kou</div>
+                    <div class="kanji-meaning">mouth</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">耳</div>
+                    <div class="kanji-reading">mimi</div>
+                    <div class="kanji-meaning">ear</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">足</div>
+                    <div class="kanji-reading">ashi / soku</div>
+                    <div class="kanji-meaning">leg, foot</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">力</div>
+                    <div class="kanji-reading">chikara / ryoku</div>
+                    <div class="kanji-meaning">power, strength</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row-section">
+            <div class="row-title">Row 5: Family & School</div>
+            <div class="kanji-grid">
+                <div class="kanji-card">
+                    <div class="kanji-character">父</div>
+                    <div class="kanji-reading">chichi / fu</div>
+                    <div class="kanji-meaning">father</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">母</div>
+                    <div class="kanji-reading">haha / bo</div>
+                    <div class="kanji-meaning">mother</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">先</div>
+                    <div class="kanji-reading">saki / sen</div>
+                    <div class="kanji-meaning">ahead, previous</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">学</div>
+                    <div class="kanji-reading">gaku</div>
+                    <div class="kanji-meaning">study</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">校</div>
+                    <div class="kanji-reading">kou</div>
+                    <div class="kanji-meaning">school</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">友</div>
+                    <div class="kanji-reading">tomo / yuu</div>
+                    <div class="kanji-meaning">friend</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">本</div>
+                    <div class="kanji-reading">hon / moto</div>
+                    <div class="kanji-meaning">book, origin</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">毎</div>
+                    <div class="kanji-reading">mai</div>
+                    <div class="kanji-meaning">every</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">生</div>
+                    <div class="kanji-reading">i / sei</div>
+                    <div class="kanji-meaning">life, birth</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">何</div>
+                    <div class="kanji-reading">nani / ka</div>
+                    <div class="kanji-meaning">what</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row-section">
+            <div class="row-title">Row 6: Directions & Position</div>
+            <div class="kanji-grid">
+                <div class="kanji-card">
+                    <div class="kanji-character">前</div>
+                    <div class="kanji-reading">mae / zen</div>
+                    <div class="kanji-meaning">before, front</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">後</div>
+                    <div class="kanji-reading">ushiro / go</div>
+                    <div class="kanji-meaning">behind, after</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">外</div>
+                    <div class="kanji-reading">soto / gai</div>
+                    <div class="kanji-meaning">outside</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">左</div>
+                    <div class="kanji-reading">hidari / sa</div>
+                    <div class="kanji-meaning">left</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">右</div>
+                    <div class="kanji-reading">migi / yuu</div>
+                    <div class="kanji-meaning">right</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">東</div>
+                    <div class="kanji-reading">higashi / tou</div>
+                    <div class="kanji-meaning">east</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">西</div>
+                    <div class="kanji-reading">nishi / sei</div>
+                    <div class="kanji-meaning">west</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">南</div>
+                    <div class="kanji-reading">minami / nan</div>
+                    <div class="kanji-meaning">south</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">北</div>
+                    <div class="kanji-reading">kita / hoku</div>
+                    <div class="kanji-meaning">north</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">名</div>
+                    <div class="kanji-reading">na / mei</div>
+                    <div class="kanji-meaning">name</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row-section">
+            <div class="row-title">Row 7: Animals & Weather</div>
+            <div class="kanji-grid">
+                <div class="kanji-card">
+                    <div class="kanji-character">牛</div>
+                    <div class="kanji-reading">ushi / gyuu</div>
+                    <div class="kanji-meaning">cow</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">馬</div>
+                    <div class="kanji-reading">uma / ba</div>
+                    <div class="kanji-meaning">horse</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">魚</div>
+                    <div class="kanji-reading">sakana / gyo</div>
+                    <div class="kanji-meaning">fish</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">貝</div>
+                    <div class="kanji-reading">kai</div>
+                    <div class="kanji-meaning">shellfish</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">雨</div>
+                    <div class="kanji-reading">ame / u</div>
+                    <div class="kanji-meaning">rain</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">天</div>
+                    <div class="kanji-reading">ten</div>
+                    <div class="kanji-meaning">heaven, sky</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">気</div>
+                    <div class="kanji-reading">ki</div>
+                    <div class="kanji-meaning">spirit, air</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">車</div>
+                    <div class="kanji-reading">kuruma / sha</div>
+                    <div class="kanji-meaning">car, vehicle</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">門</div>
+                    <div class="kanji-reading">mon</div>
+                    <div class="kanji-meaning">gate</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">午</div>
+                    <div class="kanji-reading">go</div>
+                    <div class="kanji-meaning">noon</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row-section">
+            <div class="row-title">Row 8: Adjectives</div>
+            <div class="kanji-grid">
+                <div class="kanji-card">
+                    <div class="kanji-character">大</div>
+                    <div class="kanji-reading">oo / dai</div>
+                    <div class="kanji-meaning">big</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">小</div>
+                    <div class="kanji-reading">chii / shou</div>
+                    <div class="kanji-meaning">small</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">高</div>
+                    <div class="kanji-reading">taka / kou</div>
+                    <div class="kanji-meaning">high, expensive</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">安</div>
+                    <div class="kanji-reading">yasu / an</div>
+                    <div class="kanji-meaning">cheap, peaceful</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">新</div>
+                    <div class="kanji-reading">atara / shin</div>
+                    <div class="kanji-meaning">new</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">古</div>
+                    <div class="kanji-reading">furu / ko</div>
+                    <div class="kanji-meaning">old</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">長</div>
+                    <div class="kanji-reading">naga / chou</div>
+                    <div class="kanji-meaning">long, chief</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">多</div>
+                    <div class="kanji-reading">oo / ta</div>
+                    <div class="kanji-meaning">many</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">少</div>
+                    <div class="kanji-reading">suko / shou</div>
+                    <div class="kanji-meaning">few, little</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">早</div>
+                    <div class="kanji-reading">haya / sou</div>
+                    <div class="kanji-meaning">early</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row-section">
+            <div class="row-title">Row 9: Action Verbs (1)</div>
+            <div class="kanji-grid">
+                <div class="kanji-card">
+                    <div class="kanji-character">行</div>
+                    <div class="kanji-reading">i / kou</div>
+                    <div class="kanji-meaning">go, conduct</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">来</div>
+                    <div class="kanji-reading">ku / rai</div>
+                    <div class="kanji-meaning">come, next</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">食</div>
+                    <div class="kanji-reading">ta / shoku</div>
+                    <div class="kanji-meaning">eat, food</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">見</div>
+                    <div class="kanji-reading">mi / ken</div>
+                    <div class="kanji-meaning">see</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">入</div>
+                    <div class="kanji-reading">i / nyuu</div>
+                    <div class="kanji-meaning">enter, put in</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">出</div>
+                    <div class="kanji-reading">de / shutsu</div>
+                    <div class="kanji-meaning">exit, go out</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">立</div>
+                    <div class="kanji-reading">ta / ritsu</div>
+                    <div class="kanji-meaning">stand</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">書</div>
+                    <div class="kanji-reading">ka / sho</div>
+                    <div class="kanji-meaning">write, book</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">言</div>
+                    <div class="kanji-reading">i / gen</div>
+                    <div class="kanji-meaning">say, word</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">飲</div>
+                    <div class="kanji-reading">no / in</div>
+                    <div class="kanji-meaning">drink</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row-section">
+            <div class="row-title">Row 10: Action Verbs (2) & Time</div>
+            <div class="kanji-grid">
+                <div class="kanji-card">
+                    <div class="kanji-character">話</div>
+                    <div class="kanji-reading">hanashi / wa</div>
+                    <div class="kanji-meaning">talk, story</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">読</div>
+                    <div class="kanji-reading">yo / doku</div>
+                    <div class="kanji-meaning">read</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">語</div>
+                    <div class="kanji-reading">go</div>
+                    <div class="kanji-meaning">language, word</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">聞</div>
+                    <div class="kanji-reading">ki / bun</div>
+                    <div class="kanji-meaning">hear, listen</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">間</div>
+                    <div class="kanji-reading">aida / kan</div>
+                    <div class="kanji-meaning">between, interval</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">買</div>
+                    <div class="kanji-reading">ka / bai</div>
+                    <div class="kanji-meaning">buy</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">休</div>
+                    <div class="kanji-reading">yasu / kyuu</div>
+                    <div class="kanji-meaning">rest, holiday</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">時</div>
+                    <div class="kanji-reading">toki / ji</div>
+                    <div class="kanji-meaning">time, hour</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">週</div>
+                    <div class="kanji-reading">shuu</div>
+                    <div class="kanji-meaning">week</div>
+                </div>
+                <div class="kanji-card">
+                    <div class="kanji-character">道</div>
+                    <div class="kanji-reading">michi / dou</div>
+                    <div class

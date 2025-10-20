@@ -1,1 +1,1 @@
-# 100-kanji
+# 100-kanji List
